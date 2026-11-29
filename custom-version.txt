@@ -1,5 +1,5 @@
-version=2026.1126.091721
-date=2026-11-26
+version=2026.1129.210916
+date=2026-11-29
 notes1=定制菜单名称修正为 Plugins → All_WLab Custom Tools。更新后重启 Fiji 即可生效，无需手工删除插件。
-builtAt=2026-11-26 09:17:21
-sha256=269171e9ac14b8ee36a15c0b59150f3d91a57b9dcc338a4fdb0911896585242c
+builtAt=2026-11-29 21:09:16
+sha256=cf916fb32d03b72fd382ffd29122d88461818b0fd180c8f9f6d2cb1971473365

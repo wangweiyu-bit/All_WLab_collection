@@ -1,5 +1,5 @@
-version=2026.1208.111035
+version=2026.1208.113304
 date=2026-12-08
-notes1=新增 · 1-22 RGB 通道批量换色与合并
-builtAt=2026-12-08 11:10:35
-sha256=566165d74fe16df657cb5f8e06de1846e0ba10c858bfae41a49f7d6c1f61e3f2
+notes1=更新 · 1-22 RGB 通道批量换色与合并：封面、图像对照封面
+builtAt=2026-12-08 11:33:04
+sha256=6054c0b646f7b2d3ec6639328f5b200c3f26b38599a746a3aff83c478aecb5e8

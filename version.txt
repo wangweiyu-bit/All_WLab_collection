@@ -1,5 +1,5 @@
-version=2026.1208.113304
+version=2026.1208.163525
 date=2026-12-08
-notes1=更新 · 1-22 RGB 通道批量换色与合并：封面、图像对照封面
-builtAt=2026-12-08 11:33:04
-sha256=6054c0b646f7b2d3ec6639328f5b200c3f26b38599a746a3aff83c478aecb5e8
+notes1=更新 · 1-16 IF 通用细胞计数：IJM 内容
+builtAt=2026-12-08 16:35:25
+sha256=1cecaca1d4c9a3c12079a479857da34d661768fca5087841ea875d06c386bedb

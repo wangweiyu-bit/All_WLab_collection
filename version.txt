@@ -1,5 +1,5 @@
-version=2026.1208.163525
-date=2026-12-08
-notes1=更新 · 1-16 IF 通用细胞计数：IJM 内容
-builtAt=2026-12-08 16:35:25
-sha256=1cecaca1d4c9a3c12079a479857da34d661768fca5087841ea875d06c386bedb
+version=2026.1210.083908
+date=2026-12-10
+notes1=在 Plugins → All_WLab Collection Tools 的第一行点击「打开 WLab 工作台」，即可进入新版工作台。
+builtAt=2026-12-10 08:39:08
+sha256=d78afcafc9748e2d8bc156741c42d55ace9b62c68a4bd1a5107c834b761ce667

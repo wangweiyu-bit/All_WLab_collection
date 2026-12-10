@@ -1,5 +1,5 @@
-version=2026.1210.083908
+version=2026.1210.150903
 date=2026-12-10
-notes1=在 Plugins → All_WLab Collection Tools 的第一行点击「打开 WLab 工作台」，即可进入新版工作台。
-builtAt=2026-12-10 08:39:08
-sha256=d78afcafc9748e2d8bc156741c42d55ace9b62c68a4bd1a5107c834b761ce667
+notes1=更新 · 1-01 平均荧光强度测量1：原版视频链接
+builtAt=2026-12-10 15:09:03
+sha256=de48f3ce901f1589d92509d09df002f48d11917cfa77fbf89e3369b8b7965a30
